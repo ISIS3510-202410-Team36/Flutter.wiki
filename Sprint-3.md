@@ -51,4 +51,4 @@
 ### Ethics Video:
 * The video can be found in the following link:
 ### Considerations:
-* Because of the separation of the group, all the Milestones, Issues, and Branches are in the ISIS3510-202310-Team35 organization, in the flutter repository.
+* Because of the separation of the group, all the Milestones, Issues, and Pull Requests are in the ISIS3510-202310-Team35 organization, in the flutter repository.
