@@ -8,3 +8,20 @@
 
 #### Scenario: Initializing the view with connection, but then it is suddenly lost.
 * When the user goes to the search view having internet connection, the most up-to-date trending products are displayed and saved into cache. The user can search products considering their category and use. If there is a list of products resulting from a search, and the connection is lost, they are still displayed, but no further information can be gathered (information regarding the seller of the product). When the connection is restored, the user is notified through an AlertDialog and each of the cards containing the products are now enabled for further information.
+
+
+### Publish View
+
+#### Scenario: Initializing the view without internet connection.
+*When the user goes to the publish view without having internet connection, the view inmediatly throws an AlertDialog informing the user that there is not connection. The user will be able to insert all the information regarding the product (its name, price) and also either to take the photo of it or pick it from the gallery. However, the publish button is disabled until the connection is restored. The information regarding the product is saved, so that the user doesn't need to rewrite it.
+
+#### Scenario: Initializing the view with connection, but then it is suddenly lost.
+* When the user goes to the Publish View having internet connection, all the functionalities are available. However, if the connection is lost, an AlertDialog is displayed and the only effect is that the publish button is disabled. If the user had already registered data, it isn't lost, even if he goes to another view and then returns, because it is stored in the cache.
+
+
+### Home View
+#### Scenario: Initializing the view without internet connection.
+* When the user goes to the Home View without having internet connection, the view inmediatly throws an AlertDialog informing the user that there is not connection. The information regarding the number of users and products is retrieved from the cache, if in the previous session it was stored. But if the first time the user access the app, no information is displayed. This is a network falling back to cache strategy. On the other hand, the user can still choose a category, and its redirected to the search view, but no search can be done.
+
+#### Scenario: Initializing the view with connection, but then it is suddenly lost.
+* When the user access the Home View with connection, the values for the number of user and products are actualized in cache, so that they are up-to-date. If the connection is lost, these values are still displayed because they are  already stored in cache. 
