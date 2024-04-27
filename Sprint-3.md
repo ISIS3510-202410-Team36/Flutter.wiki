@@ -49,6 +49,6 @@
 
 ## Group Competences
 ### Ethics Video:
-* The video can be found in the following link:
+* The video can be found in the following link: https://youtu.be/Mz1pjfbivRM
 ### Considerations:
 * Because of the separation of the group, all the Milestones, Issues, and Pull Requests are in the ISIS3510-202310-Team35 organization, in the flutter repository.
