@@ -26,6 +26,23 @@
 #### Scenario: Initializing the view with connection, but then it is suddenly lost.
 * When the user access the Home View with connection, the values for the number of user and products are actualized in cache, so that they are up-to-date. If the connection is lost, these values are still displayed because they are  already stored in cache. 
 
+### Login View (Cristian)
+#### Scenario: Loading the app without internet connection.
+* When the opens the app without internet connection, the app alerts the user to connect to the internet and blocks any activity.
+
+#### Scenario: Trying to log in with connection, but then it is suddenly lost.
+* When the user starts logging in but loses connection to internet, the logging process should inmediately stop and an alert screen will tell the user to please connect to the internet.
+
+### Register View (Cristian)
+#### Scenario: Registering in the app without internet connection.
+* When the register view opens and the user tries to register without internet connection, the app alerts the user to connect to the internet and blocks any activity.
+
+#### Scenario: Trying to register with connection, but then it is suddenly lost.
+* When the user starts registering but loses connection to internet, the logging process should inmediately stop and an alert screen will tell the user to please connect to the internet.
+
+### Cart View (Cristian)
+#### Scenario: The user enters to the cart view while there is no internet connection.
+* When the user enters the cart view and there is no internet the app shows an alert notifying the user so that they connect to the internet and also shows the cached products.
 
 ## List of Functionalities Implemented:
 ### During Sprint 2
@@ -38,6 +55,14 @@
 * BQ type 2: To show the most trending products.
 * Detection of phone shake and then go to the publish view.
 
+#### Cristian
+* Login View and logic.
+* Register View and logic.
+* Firebase authentication. 
+* Cart view and logic.
+* Search view logic.
+* Repository pattern implentation.
+
 ### During Sprint 3
 #### Santiago
 * BQ type 2: To show the user the recomended products.
@@ -46,6 +71,13 @@
 * To publish a new product, choosing the image either from the gallery or the camera.
 * Image cahing using picasso.
 * Eventual connectivity protection for the search, home and publish view.
+
+#### Cristian
+* Eventual connectivity management for login view
+* Eventual connectivity management for register view
+* Eventual connectivity management for cart view
+* Singleton pattern implementation
+* Caching using firebase tools
 
 ## Group Competences
 ### Ethics Video:
