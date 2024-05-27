@@ -57,6 +57,16 @@ The value proposition of the UniMarket App can be explained from 4 different poi
 * Singleton pattern implementation
 * Caching using firebase tools
 
+### During Sprint 4
+#### Santiago
+* To create a new view for a chat feature.
+* To send messages between users in an asynchronous way.
+* To save into cache the recent messages received by the user.
+* Eventual connectivity protection for the chat view.
+
+#### Cristian
+* 
+
 ## Group Competences
 ### Ethics Video:
 * The video can be found in the following link: 
