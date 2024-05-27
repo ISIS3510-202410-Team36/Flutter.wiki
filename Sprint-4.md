@@ -69,6 +69,6 @@ The value proposition of the UniMarket App can be explained from 4 different poi
 
 ## Group Competences
 ### Ethics Video:
-* The video can be found in the following link: 
+* The video can be found in the following link: https://youtu.be/39-o8xFPXl0
 ### Considerations:
 * 
