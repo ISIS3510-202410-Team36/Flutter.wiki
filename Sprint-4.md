@@ -21,7 +21,10 @@ The value proposition of the UniMarket App can be explained from 4 different poi
 ### Collected Data
 * Throughout the data we collect, regarding user patterns of consume and patterns of bought products, we enhance the user experience. For instance, as we identify that the new products are prefered by certain population of users, and the used products by other population of users, we recommend products according to this profiling of the users. For doing this, we have developed an interactive search filter on which the products are separed depending on its use and category. If the users select the "old product" option, then the icon turns into grey, but if they select the "new product" option, then the icon turns into yellow. In this way, taking into account the previous selections of the users, we separe them into yellow users and grey users.
 
-
+## Micro-optimization Strategies
+### Strategy 1: Lifecycle of the Widgets
+#### Before the changes
+#### After the changes
 ## List of Functionalities Implemented:
 ### During Sprint 2
 #### Santiago
