@@ -39,7 +39,7 @@ The value proposition of the UniMarket App can be explained from 4 different poi
 * Throughout the data we collect, regarding user patterns of consume and patterns of bought products, we enhance the user experience. For instance, as we identify that the new products are prefered by certain population of users, and the used products by other population of users, we recommend products according to this profiling of the users. For doing this, we have developed an interactive search filter on which the products are separed depending on its use and category. If the users select the "old product" option, then the icon turns into grey, but if they select the "new product" option, then the icon turns into yellow. In this way, taking into account the previous selections of the users, we separe them into yellow users and grey users.
 
 ## Micro-optimization Strategies
-### Strategy 1: Lifecycle of the Widgets
+### Strategy 1: Lifecycle of the Widgets (Santiago Bastos)
 #### Before the changes
 ![image](https://github.com/ISIS3510-202410-Team36/Flutter/assets/88841538/3e6f884d-45e9-4119-aa8f-7aa235136dd9)
 
@@ -100,5 +100,3 @@ The value proposition of the UniMarket App can be explained from 4 different poi
 ## Group Competences
 ### Ethics Video:
 * The video can be found in the following link: https://youtu.be/39-o8xFPXl0
-### Considerations:
-* 
