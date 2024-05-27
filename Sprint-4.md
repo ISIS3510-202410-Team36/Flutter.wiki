@@ -58,6 +58,9 @@ The app size is a very important factor when making micro-optimizations. It is a
 
 [[code snippets of dirty code removed to improve app size]]
 
+We ran a compiling test that checked the size of the code befora and after the optimization (with the following line of code flutter build apk --analyze-size --target-platform=android-arm64 ). The results show us that although is not a huge amount of memory optimized, when we compare the before and after is a huge difference and we conclude that this type of microoptimization is worth to do. We also concluded that the biggest difference was in the space taken by the imports, beacause an import may use hundreds of libraries and other imports that might not even be being used.
+
+![image](https://github.com/ISIS3510-202410-Team36/Flutter/assets/98497136/2debf250-bb03-4290-9edf-2e3d7718f39d)
 
 
 
