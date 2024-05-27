@@ -1,8 +1,16 @@
 ## Value Proposition
 
-The value proposition of UniMarket can be explained from 3 different points:
+The value proposition of the UniMarket App can be explained from 4 different points:
 
 ### Implemented Features
+* We have provided a set of features that are very useful for the user, and that are oriented to improve his experience while using the app. They are described in the following list:
+
+1. There is a home page where all the categories of the products are shown. This is very useful as it helps the user to do a search more efficiently by just clicking one of them. 
+2. There is a search page where the user can apply some filters to make it easier to find what he is looking for. In this view are shown the most trending products and an interactive icon that changes it's color and figure according to the user selection.
+3. There is a Publish page where the user can publish the products he wants to sell. We have provided the user the option to either select the photo of the product from the gallery or to take it directly in the moment with the camera. In addition, the user can be confident that if there is no internet connection, he can still publish the product, and it will be visible when the connection is restored.
+4. There is a cart that the user can use as he navigates throug the app. The user can add products to this cart but also remove them. In the end, he can buy all the products existing in the cart, or just remove them all.
+5. There is an authentication and registration feature, that allows the user to receive a personalized service from the app, as his preferences and buy patterns are stored. In this way, each time the user registers in the app and logs in, his experience won't be affected by the phone from which he is connecting himself.
+6. The application is a CAS, so that the user experience inside the app matches the user experience outside the app. For this reason, the application addapts to the amount of light in the place where the user is, recommending either a light other dark theme. It also alerts the user when there is too much noise in the environment.
 
 ### Implemented Business Questions
 * One of our main purposes is that the users feel that they are using a personalized app. For this reason we have implemented mainly business questions type 2. The business question regarding the trending products was implemented to provide the user a set of products that he might like, as the population similar to him have bought those products a lot of time. This also tries to make the user feel that the app is always offering something that he might want. The business question regarding the recommended products to the user is implemented to make the user experience more fluent. For instance, when a user searches a product, in the detailed information view are some other products similar to the one that he has just selected. This makes the search experience better for the user, as he can find the product he wants in less time while going from one detailed product to another.
@@ -12,6 +20,7 @@ The value proposition of UniMarket can be explained from 3 different points:
 
 ### Collected Data
 * Throughout the data we collect, regarding user patterns of consume and patterns of bought products, we enhance the user experience. For instance, as we identify that the new products are prefered by certain population of users, and the used products by other population of users, we recommend products according to this profiling of the users. For doing this, we have developed an interactive search filter on which the products are separed depending on its use and category. If the users select the "old product" option, then the icon turns into grey, but if they select the "new product" option, then the icon turns into yellow. In this way, taking into account the previous selections of the users, we separe them into yellow users and grey users.
+
 
 ## List of Functionalities Implemented:
 ### During Sprint 2
