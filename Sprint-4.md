@@ -107,7 +107,12 @@ We ran a compiling test that checked the size of the code befora and after the o
 * Eventual connectivity protection for the chat view.
 
 #### Cristian
-* 
+* Space microoptimization
+* Isolate for constant network state update
+* Enhancements of UX in login and register view
+* Setting view
+* User information view
+* Preference storage for users
 
 ## Group Competences
 ### Ethics Video:
