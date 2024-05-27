@@ -4,6 +4,7 @@ The value proposition of the UniMarket App can be explained from 4 different poi
 
 ### Implemented Features
 * We have provided a set of features that are very useful for the user, and that are oriented to improve his experience while using the app. They are described in the following list:
+![image](https://github.com/ISIS3510-202410-Team36/Flutter/assets/98497136/b8d7e916-0db7-46d3-8c84-e71739dda2dc)
 
 1. There is a home page where all the categories of the products are shown. This is very useful as it helps the user to do a search more efficiently by just clicking one of them. 
 2. There is a search page where the user can apply some filters to make it easier to find what he is looking for. In this view are shown the most trending products and an interactive icon that changes it's color and figure according to the user selection.
