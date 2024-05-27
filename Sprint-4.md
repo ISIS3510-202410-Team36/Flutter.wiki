@@ -11,6 +11,9 @@ The value proposition of the UniMarket App can be explained from 4 different poi
 ![image](https://github.com/ISIS3510-202410-Team36/Flutter/assets/98497136/b8d7e916-0db7-46d3-8c84-e71739dda2dc)
 
 2. There is a search page where the user can apply some filters to make it easier to find what he is looking for. In this view are shown the most trending products and an interactive icon that changes it's color and figure according to the user selection.
+
+![image](https://github.com/ISIS3510-202410-Team36/Flutter/assets/98497136/f5517927-d4a3-4212-8290-95f5a9292d1e)
+
 3. There is a Publish page where the user can publish the products he wants to sell. We have provided the user the option to either select the photo of the product from the gallery or to take it directly in the moment with the camera. In addition, the user can be confident that if there is no internet connection, he can still publish the product, and it will be visible when the connection is restored.
 
 ![image](https://github.com/ISIS3510-202410-Team36/Flutter/assets/98497136/975a824a-7585-4d53-b575-bcd7c7d2420b)
