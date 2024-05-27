@@ -52,6 +52,12 @@ The value proposition of the UniMarket App can be explained from 4 different poi
 
 * In the image above is shown the micro-optimization done for the Publish View. This view was allocating innecesary variables (TextEditingControllers) in memory, this is the reason why in the before image the memory size scale was bigger (700M) than the after imagen memory size scale (500M). There were also a lot of garbage colletions because the memory was full in a short time, as there were a lot of instances of the textEditingControllers. By implementing the dispose() function, the amount of TextEditingController intances was reduced significantly, causing a decrease in the number of garbage colletions.
 
+### Strategy 2: Size of the app (Cristian Acuña)
+
+[[code snippets of dirty code removed to improve app size]]
+
+
+
 ## List of Functionalities Implemented:
 ### During Sprint 2
 #### Santiago
