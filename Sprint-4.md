@@ -13,7 +13,13 @@ The value proposition of the UniMarket App can be explained from 4 different poi
 2. There is a search page where the user can apply some filters to make it easier to find what he is looking for. In this view are shown the most trending products and an interactive icon that changes it's color and figure according to the user selection.
 3. There is a Publish page where the user can publish the products he wants to sell. We have provided the user the option to either select the photo of the product from the gallery or to take it directly in the moment with the camera. In addition, the user can be confident that if there is no internet connection, he can still publish the product, and it will be visible when the connection is restored.
 4. There is a cart that the user can use as he navigates throug the app. The user can add products to this cart but also remove them. In the end, he can buy all the products existing in the cart, or just remove them all.
+
+
 5. There is an authentication and registration feature, that allows the user to receive a personalized service from the app, as his preferences and buy patterns are stored. In this way, each time the user registers in the app and logs in, his experience won't be affected by the phone from which he is connecting himself.
+
+![image](https://github.com/ISIS3510-202410-Team36/Flutter/assets/98497136/2ab44d28-34ee-44b6-9aae-e76586d09f5e)
+
+
 6. The application is a CAS, so that the user experience inside the app matches the user experience outside the app. For this reason, the application addapts to the amount of light in the place where the user is, recommending either a light other dark theme. It also alerts the user when there is too much noise in the environment.
 
 ### Implemented Business Questions
