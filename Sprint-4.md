@@ -54,7 +54,10 @@ The value proposition of the UniMarket App can be explained from 4 different poi
 
 ### Strategy 2: Size of the app (Cristian Acuña)
 
+The app size is a very important factor when making micro-optimizations. It is always important to remember that the average person has rather limited resources in general, and storage and memory is one of those resources. Usually when we code we think some lines of code that is commented or dead code is not going to make the difference, but when we take into account that this behaviour repeats itself in many files we might end up with a considerable amount of space that may occupy important storage and memory that could ultimately affect the performance of the application and the user's device itself. We decided to eliminate dirty code, meaning commented code, unused imports, dead code and bad prints for "debugging" to see if it would improve the size usage of the app. In the next page you can see the code snippets that were eliminated. 
+
 [[code snippets of dirty code removed to improve app size]]
+
 
 
 
