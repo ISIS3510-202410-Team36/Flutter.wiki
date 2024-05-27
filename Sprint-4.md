@@ -41,13 +41,16 @@ The value proposition of the UniMarket App can be explained from 4 different poi
 ## Micro-optimization Strategies
 ### Strategy 1: Lifecycle of the Widgets
 #### Before the changes
-![image](https://github.com/ISIS3510-202410-Team36/Flutter/assets/88841538/cd273029-3235-4c78-8559-14ead80930b9)
+![image](https://github.com/ISIS3510-202410-Team36/Flutter/assets/88841538/3e6f884d-45e9-4119-aa8f-7aa235136dd9)
 
 
 #### After the changes
 ![image](https://github.com/ISIS3510-202410-Team36/Flutter/assets/88841538/b55ed5d3-3c23-4190-b064-b41f4bebc24d)
 
+#### Explanation
+![image](https://github.com/ISIS3510-202410-Team36/Flutter/assets/88841538/8682862c-1952-4624-a6c1-d4cc011cacc6)
 
+* In the image above is shown the micro-optimization done for the Publish View. This view was allocating innecesary variables (TextEditingControllers) in memory, this is the reason why in the before image the memory size scale was bigger (700M) than the after imagen memory size scale (500M). There were also a lot of garbage colletions because the memory was full in a short time, as there were a lot of instances of the textEditingControllers. By implementing the dispose() function, the amount of TextEditingController intances was reduced significantly, causing a decrease in the number of garbage colletions.
 
 ## List of Functionalities Implemented:
 ### During Sprint 2
