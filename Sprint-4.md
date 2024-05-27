@@ -1,3 +1,5 @@
+(**Disclaimer:** some issues and pull requests might be in the repository: https://github.com/ISIS3510-202410-Team5/Flutter because our group was split and we changed repository)
+
 ## Value Proposition
 
 The value proposition of the UniMarket App can be explained from 4 different points:
