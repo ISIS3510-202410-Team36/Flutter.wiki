@@ -41,7 +41,14 @@ The value proposition of the UniMarket App can be explained from 4 different poi
 ## Micro-optimization Strategies
 ### Strategy 1: Lifecycle of the Widgets
 #### Before the changes
+![image](https://github.com/ISIS3510-202410-Team36/Flutter/assets/88841538/cd273029-3235-4c78-8559-14ead80930b9)
+
+
 #### After the changes
+![image](https://github.com/ISIS3510-202410-Team36/Flutter/assets/88841538/b55ed5d3-3c23-4190-b064-b41f4bebc24d)
+
+
+
 ## List of Functionalities Implemented:
 ### During Sprint 2
 #### Santiago
